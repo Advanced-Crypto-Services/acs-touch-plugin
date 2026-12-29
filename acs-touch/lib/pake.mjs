@@ -1,4 +1,4 @@
-// The computer's side of pairing: SPAKE2 (RFC 9382, P256-SHA256-HKDF-HMAC), party A. See docs/agents.md.
+// The computer's side of pairing: SPAKE2 (RFC 9382, P256-SHA256-HKDF-HMAC), party A.
 // Node has no SPAKE2 and no point addition, so the curve math is here, with BigInt and no packages.
 import { createHash, createHmac, randomBytes } from 'node:crypto';
 
