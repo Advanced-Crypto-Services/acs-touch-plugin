@@ -1,0 +1,14 @@
+{
+    "name": "acs",
+    "description": "Plugins for the ACS Touch",
+    "owner": {
+        "name": "Advanced Crypto Services"
+    },
+    "plugins": [
+        {
+            "name": "acs-touch",
+            "source": "./acs-touch",
+            "description": "Shows on your ACS Touch when an agent works, needs you or finishes."
+        }
+    ]
+}
