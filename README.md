@@ -50,3 +50,7 @@ Type `/acs-touch:unlink` in Claude Code or `$acs-touch:unlink` in Codex. Then re
 ## Help
 
 https://marketplace.advancedcryptoservices.com/support/touch
+
+## License
+
+MIT, see `LICENSE`. It covers this plugin only, not the software of the Touch.

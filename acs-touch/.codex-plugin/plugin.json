@@ -1,6 +1,7 @@
 {
     "name": "acs-touch",
     "version": "0.2.0",
+    "license": "MIT",
     "description": "Shows on your ACS Touch when an agent works, needs you or finishes. Your local network only.",
     "author": {
         "name": "Advanced Crypto Services"
